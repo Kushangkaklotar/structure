@@ -1,0 +1,172 @@
+/* 
+  Localizable.strings
+  Korvani
+
+  Created by Kushang kaklotar on 10/07/26.
+  
+*/
+
+// MARK: - Basic Info -
+"NEXT" = "अगला";
+"GOT_IT" = "समझ गया";
+
+// MARK: - Splash -
+"SPLASH_SUBTITLE" = "खोजें। देखें। आनंद लें।";
+
+// MARK: - On Boarding -
+"PAGE1_TITLE" = "असीमित\nमनोरंजन";
+"PAGE1_INFO" = "विस्तृत जानकारी, रेटिंग, जॉनर और कास्ट डिटेल्स के साथ हजारों मूवीज़ ब्राउज़ करें।";
+"PAGE2_TITLE" = "एक नज़र में मौसम";
+"PAGE2_INFO" = "सटीक पूर्वानुमान और रीयल-टाइम मौसम अपडेट के साथ कभी भी, कहीं भी अपडेट रहें।";
+"PAGE3_TITLE" = "आपकी पसंद,\nआपकी जगह";
+"PAGE3_INFO" = "अपनी पसंदीदा चीज़ों को एक ही जगह रखें और और भी बहुत कुछ खोजें जो आपको पसंद आएगा।";
+"PAGE4_TITLE" = "अपनी अगली पसंदीदा\nफिल्म खोजें";
+"PAGE4_INFO" = "ट्रेंडिंग फिल्में, टीवी शो, ट्रेलर, रेटिंग, समीक्षाएं और देखने के विकल्प - सब कुछ एक ही जगह पर खोजें।";
+"INFO_ONLY" = "केवल जानकारी के लिए";
+"PAGE4_MOREINFO" = "यह ऐप फिल्में स्ट्रीम या होस्ट नहीं करता है। यह आपको सामग्री खोजने, ट्रेलर देखने, रेटिंग देखने और वैध स्ट्रीमिंग प्लेटफ़ॉर्म खोजने में मदद करता है।";
+
+// MARK: - Home Screen -
+"WELCOME" = "स्वागत है,";
+"SMART_HUB" = "स्मार्ट हब";
+"APP_PERMISSION_NOT_GIV" = "मौसम की जानकारी पाने के लिए अनुमति दें";
+"UNIT_CONVERTER" = "यूनिट कनवर्टर";
+"UNIT_CONVERTER_TAGLINE" = "यूनिट तुरंत बदलें";
+"TRANSLATE" = "अनुवाद करें";
+"TRANSLATE_TAGLINE" = "तुरंत अनुवाद";
+"WALLPAPERS" = "एचडी वॉलपेपर";
+"WALLPAPERS_TAGLINE" = "वॉलपेपर ब्राउज़ करें और डाउनलोड करें";
+"ABOUT_CELEBRITY" = "सेलिब्रिटी के बारे में";
+"VIEW_ALL" = "सभी देखें";
+
+// MARK: - Search Screen -
+"SEARCH_PLACEHOLDER" = "मूवीज़ और टीवी शो खोजें";
+"MOVIES" = "मूवीज़";
+"SERIES" = "सीरीज़";
+"SEARCH_MEDIA" = "मूवीज़ या सीरीज़ खोजें";
+"NEWEARCH_PLACEHOLDER" = "टाइटल, एक्टर या जॉनर खोजकर अपनी पसंदीदा मूवीज़ खोजें।";
+"NO_SEARCH_DATA" = "कोई डेटा नहीं मिला";
+"NO_SEARCH_DATA_FOUND" = "इसके लिए कोई डेटा नहीं मिला";
+
+// MARK: - Weather Screen -
+"WEATHER" = "मौसम";
+"MAXIMUM" = "अधिकतम";
+"HUMIDITY" = "नमी";
+"WIND" = "हवा";
+"FORECAST" = "7-दिन का पूर्वानुमान";
+
+// MARK: - Unit Converter -
+"METERS" = "मीटर";
+"KILOMETERS" = "किलोमीटर";
+"CENTIMETERS" = "सेंटीमीटर";
+"MILLIMETERS" = "मिलीमीटर";
+"FEET" = "फीट";
+"INCHES" = "इंच";
+"MILES" = "मील";
+"YARDS" = "गज";
+"KILOGRAMS" = "किलोग्राम";
+"GRAMS" = "ग्राम";
+"MILIGRAMS" = "मिलीग्राम";
+"POUNDS" = "पाउंड";
+"OUNCES" = "औंस";
+"TONNES" = "टन";
+"STONE" = "स्टोन";
+"M/S" = "मी/से";
+"KM/H" = "किमी/घं";
+"MPH" = "मील/घं";
+"KNOTS" = "नॉट्स";
+"FT/S" = "फीट/से";
+"BYTES" = "बाइट्स";
+"KB" = "केबी";
+"MB" = "एमबी";
+"GB" = "जीबी";
+"TB" = "टीबी";
+"PB" = "पीबी";
+"LENGTH" = "लंबाई";
+"WEIGHT" = "वज़न";
+"SPEED" = "गति";
+"STORAGE" = "स्टोरेज";
+
+// MARK: - Translater -
+"SOURCE_TEXT" = "स्रोत टेक्स्ट";
+"SOURCE_PLACEHOLDER" = "अनुवाद करने के लिए कुछ लिखें…";
+"TRANSLATION_PLACEHOLDER" = "आपका अनुवाद यहां दिखाई देगा…";
+
+// MARK: - Discovery -
+"DISCOVERY" = "खोजें";
+"NEW_RELEASE" = "नई रिलीज़";
+"TOP_RATED" = "टॉप रेटेड";
+"MOST_POPULAR" = "सबसे लोकप्रिय";
+"ARRIVING_TODAY" = "आज प्रसारित हो रहा है";
+
+// MARK: - Favorite -
+"FAVORITE" = "पसंदीदा";
+"NO_FAVORITE" = "अभी तक कुछ नहीं है";
+"NO_MOVIE_TAGLINE" = "आपकी पसंदीदा मूवीज़ यहां दिखाई देंगी।";
+"NO_SERIES_TAGLINE" = "आपके पसंदीदा टीवी शो यहां दिखाई देंगे।";
+
+// MARK: - Movie Details -
+"OVERVIEW" = "अवलोकन";
+"SHOW_LESS" = "कम दिखाएं...";
+"SHOW_MORE" = "और दिखाएं...";
+"MORE_INFO" = "मूवी जानकारी";
+"TOP_CAST" = "मुख्य कलाकार";
+"CORE_CREW" = "मुख्य क्रू";
+"STATUS" = "स्थिति";
+"LANGUAGE" = "भाषा";
+"RUNTIME" = "अवधि";
+"REVENUE" = "राजस्व";
+"SEASON" = "सीज़न";
+"NO_CAST" = "कोई कलाकार नहीं मिला";
+"NO_CREW" = "कोई क्रू नहीं मिला";
+"POSTER" = "पोस्टर";
+"VIDEOS" = "वीडियो";
+"NO_PHOTOS" = "कोई फोटो नहीं मिली";
+"NO_VIDEO" = "कोई वीडियो नहीं मिला";
+"SHARE_TEXT1" = "अरे! इसे देखो";
+"SHARE_TEXT2" = "सोचा तुम्हें यह पसंद आएगा 🎬";
+
+// MARK: - Celebrity Detail -
+"BIOGRAPHY" = "जीवनी";
+"PERSONAL_INFO" = "व्यक्तिगत जानकारी";
+"NO_MEDIA" = "कोई मीडिया नहीं मिला";
+"BIRTHDAY" = "जन्मदिन";
+"AGE" = "उम्र";
+"BIRTHPLACE" = "जन्मस्थान";
+"DEPARTMENT" = "विभाग";
+
+// MARK: - Puzzle -
+"PUZZLE" = "पज़ल";
+"COMPLETED" = "पूर्ण";
+"PIECES" = "टुकड़े";
+"ORIGINAL_POSTER" = "मूल पोस्टर";
+"ORIGINAL_IMAGE_TAGLINE" = "पूरी इमेज देखने के लिए टैप करें";
+"PUZZLE_NOTES" = "हर टुकड़ा आपको पूरे मूवी पोस्टर के करीब ले जाता है। अंतिम इमेज देखने के लिए हल करते रहें।";
+"CONGRATULATION" = "बधाई हो";
+"OK" = "ठीक है";
+"PUZZLE_INSTRACTION" = "पज़ल निर्देश";
+"PUZZLE_NOTE1" = "टुकड़ा चुनने के लिए लंबे समय तक दबाएं";
+"PUZZLE_NOTE2" = "इसे सही जगह पर खींचकर छोड़ें";
+"PUZZLE_NOTE3" = "पोस्टर पूरा होने तक दोहराते रहें";
+
+// MARK: - Setting -
+"SETTING" = "सेटिंग";
+"PREFERENCES" = "प्राथमिकताएं";
+"SUPPORT_INFO" = "सहायता और जानकारी";
+"SHARE_APP" = "ऐप शेयर करें";
+"RATE_US" = "हमें रेट करें";
+"PRIVECY_POLICY" = "गोपनीयता नीति";
+"TEMS_USE" = "उपयोग की शर्तें";
+
+// MARK: - Wallpaper Export -
+"EXPORT" = "एक्सपोर्ट";
+"DOWNLOADING" = "एक्सपोर्ट हो रहा है...";
+"DOWNLOAD_SUCCESS" = "सफलतापूर्वक एक्सपोर्ट हो गया!";
+"CHECK_PHOTO_APP" = "फोटो सफलतापूर्वक फोटो ऐप में सेव हो गई!";
+"PERMISSION_ACCESS" = "अनुमति पहुंच";
+"CANCEL" = "रद्द करें";
+"OPEN_SETTING" = "सेटिंग्स खोलें";
+"ALLOW_PHOTO_DOWNLOAD" = "फोटो एक्सपोर्ट करने के लिए कृपया सेटिंग्स में फोटो लाइब्रेरी की अनुमति दें।";
+
+//MARK: - Language Screen -
+"CHUSE_LANGUAGE" = "भाषा चुनें";
+"DONE" = "पूर्ण";

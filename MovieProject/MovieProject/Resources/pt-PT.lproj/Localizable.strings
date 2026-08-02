@@ -1,0 +1,172 @@
+/* 
+  Localizable.strings
+  Korvani
+
+  Created by Kushang kaklotar on 10/07/26.
+  
+*/
+
+// MARK: - Basic Info -
+"NEXT" = "Seguinte";
+"GOT_IT" = "Percebi";
+
+// MARK: - Splash -
+"SPLASH_SUBTITLE" = "Descobre. Assiste. Desfruta.";
+
+// MARK: - On Boarding -
+"PAGE1_TITLE" = "Entretenimento\nIlimitado";
+"PAGE1_INFO" = "Explora milhares de filmes com detalhes completos, classificações, géneros e informações do elenco.";
+"PAGE2_TITLE" = "O Tempo num Relance";
+"PAGE2_INFO" = "Mantém-te informado com previsões precisas e atualizações meteorológicas em tempo real, a qualquer hora e em qualquer lugar.";
+"PAGE3_TITLE" = "Os Teus Favoritos,\nO Teu Espaço";
+"PAGE3_INFO" = "Mantém os teus favoritos num só lugar e descobre mais conteúdos que vais adorar.";
+"PAGE4_TITLE" = "Descobre o Teu Próximo\nFilme Favorito";
+"PAGE4_INFO" = "Explora filmes e séries em alta, trailers, classificações, críticas e onde assistir - tudo num só lugar.";
+"INFO_ONLY" = "APENAS INFORMATIVO";
+"PAGE4_MOREINFO" = "Esta aplicação não transmite nem aloja filmes. Ajuda-te a descobrir conteúdos, ver trailers, consultar classificações e encontrar plataformas de streaming legais.";
+
+// MARK: - Home Screen -
+"WELCOME" = "Bem-vindo a,";
+"SMART_HUB" = "Smart Hub";
+"APP_PERMISSION_NOT_GIV" = "Permite o acesso para obter o Estado do Tempo";
+"UNIT_CONVERTER" = "Conversor de Unidades";
+"UNIT_CONVERTER_TAGLINE" = "Converte unidades instantaneamente";
+"TRANSLATE" = "Traduzir";
+"TRANSLATE_TAGLINE" = "Tradução Instantânea";
+"WALLPAPERS" = "Papéis de Parede HD";
+"WALLPAPERS_TAGLINE" = "Explora e descarrega papéis de parede";
+"ABOUT_CELEBRITY" = "Sobre a Celebridade";
+"VIEW_ALL" = "Ver tudo";
+
+// MARK: - Search Screen -
+"SEARCH_PLACEHOLDER" = "Pesquisar Filmes e Séries";
+"MOVIES" = "Filmes";
+"SERIES" = "Séries";
+"SEARCH_MEDIA" = "Pesquisar Filmes ou Séries";
+"NEWEARCH_PLACEHOLDER" = "Encontra os teus filmes favoritos pesquisando por título, ator ou género.";
+"NO_SEARCH_DATA" = "Nenhum dado encontrado";
+"NO_SEARCH_DATA_FOUND" = "Nenhum dado encontrado para";
+
+// MARK: - Weather Screen -
+"WEATHER" = "Estado do Tempo";
+"MAXIMUM" = "Máxima";
+"HUMIDITY" = "Humidade";
+"WIND" = "Vento";
+"FORECAST" = "Previsão de 7 Dias";
+
+// MARK: - Unit Converter -
+"METERS" = "Metros";
+"KILOMETERS" = "Quilómetros";
+"CENTIMETERS" = "Centímetros";
+"MILLIMETERS" = "Milímetros";
+"FEET" = "Pés";
+"INCHES" = "Polegadas";
+"MILES" = "Milhas";
+"YARDS" = "Jardas";
+"KILOGRAMS" = "Quilogramas";
+"GRAMS" = "Gramas";
+"MILIGRAMS" = "Miligramas";
+"POUNDS" = "Libras";
+"OUNCES" = "Onças";
+"TONNES" = "Toneladas";
+"STONE" = "Stone";
+"M/S" = "M/s";
+"KM/H" = "Km/h";
+"MPH" = "Mph";
+"KNOTS" = "Nós";
+"FT/S" = "Ft/s";
+"BYTES" = "Bytes";
+"KB" = "KB";
+"MB" = "MB";
+"GB" = "GB";
+"TB" = "TB";
+"PB" = "PB";
+"LENGTH" = "Comprimento";
+"WEIGHT" = "Peso";
+"SPEED" = "Velocidade";
+"STORAGE" = "Armazenamento";
+
+// MARK: - Translater -
+"SOURCE_TEXT" = "Texto de Origem";
+"SOURCE_PLACEHOLDER" = "Escreve algo para traduzir…";
+"TRANSLATION_PLACEHOLDER" = "A tua tradução aparecerá aqui…";
+
+// MARK: - Discovery -
+"DISCOVERY" = "Descobrir";
+"NEW_RELEASE" = "Novos Lançamentos";
+"TOP_RATED" = "Melhor Avaliados";
+"MOST_POPULAR" = "Mais Populares";
+"ARRIVING_TODAY" = "A Estrear Hoje";
+
+// MARK: - Like -
+"FAVORITE" = "Favorito";
+"NO_FAVORITE" = "Ainda Não Há Nada Aqui";
+"NO_MOVIE_TAGLINE" = "Os teus filmes favoritos aparecerão aqui.";
+"NO_SERIES_TAGLINE" = "As tuas séries favoritas aparecerão aqui.";
+
+// MARK: - Movie Details -
+"OVERVIEW" = "Resumo";
+"SHOW_LESS" = "Mostrar menos...";
+"SHOW_MORE" = "Mostrar mais...";
+"MORE_INFO" = "Informações do filme";
+"TOP_CAST" = "Elenco Principal";
+"CORE_CREW" = "Equipa Principal";
+"STATUS" = "Estado";
+"LANGUAGE" = "Idioma";
+"RUNTIME" = "Duração";
+"REVENUE" = "Receita";
+"SEASON" = "Temporada";
+"NO_CAST" = "Nenhum Elenco Encontrado";
+"NO_CREW" = "Nenhuma Equipa Encontrada";
+"POSTER" = "Cartaz";
+"VIDEOS" = "Vídeos";
+"NO_PHOTOS" = "Nenhuma Fotografia Encontrada";
+"NO_VIDEO" = "Nenhum Vídeo Encontrado";
+"SHARE_TEXT1" = "Ei! Dá uma vista de olhos a";
+"SHARE_TEXT2" = "achei que ias gostar deste 🎬";
+
+// MARK: - Celebrity Detail -
+"BIOGRAPHY" = "Biografia";
+"PERSONAL_INFO" = "Informações Pessoais";
+"NO_MEDIA" = "Nenhum Conteúdo Encontrado";
+"BIRTHDAY" = "Aniversário";
+"AGE" = "Idade";
+"BIRTHPLACE" = "Local de Nascimento";
+"DEPARTMENT" = "Departamento";
+
+// MARK: - Puzzle -
+"PUZZLE" = "Puzzle";
+"COMPLETED" = "Concluído";
+"PIECES" = "Peças";
+"ORIGINAL_POSTER" = "Cartaz Original";
+"ORIGINAL_IMAGE_TAGLINE" = "Toca para revelar a imagem completa";
+"PUZZLE_NOTES" = "Cada peça aproxima-te do cartaz completo do filme. Continua a resolver para revelar a imagem final.";
+"CONGRATULATION" = "Parabéns";
+"OK" = "OK";
+"PUZZLE_INSTRACTION" = "Instruções do Puzzle";
+"PUZZLE_NOTE1" = "Mantém premida uma peça para a selecionar";
+"PUZZLE_NOTE2" = "Arrasta e larga-a no lugar correto";
+"PUZZLE_NOTE3" = "Repete até o cartaz estar completo";
+
+// MARK: - Setting -
+"SETTING" = "Definições";
+"PREFERENCES" = "Preferências";
+"SUPPORT_INFO" = "Suporte e Informações";
+"SHARE_APP" = "Partilhar Aplicação";
+"RATE_US" = "Avalia-nos";
+"PRIVECY_POLICY" = "Política de Privacidade";
+"TEMS_USE" = "Termos de Utilização";
+
+// MARK: - Wallpaper Export -
+"EXPORT" = "Exportar";
+"DOWNLOADING" = "A exportar...";
+"DOWNLOAD_SUCCESS" = "Exportado com Sucesso!";
+"CHECK_PHOTO_APP" = "A foto foi guardada com sucesso na aplicação Fotos!";
+"PERMISSION_ACCESS" = "Acesso a Permissões";
+"CANCEL" = "Cancelar";
+"OPEN_SETTING" = "Abrir Definições";
+"ALLOW_PHOTO_DOWNLOAD" = "Por favor, permite o acesso à biblioteca de fotos nas Definições para exportar fotos.";
+
+// MARK: - Language Change -
+"CHUSE_LANGUAGE" = "Escolher Idioma";
+"DONE" = "Concluído";

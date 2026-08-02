@@ -1,0 +1,176 @@
+/* 
+  Localizable.strings
+  Korvani
+
+  Created by Kushang kaklotar on 10/07/26.
+  
+*/
+
+// MARK: - Basic Info -
+"NEXT" = "Next";
+"GOT_IT" = "Got it";
+
+// MARK: - Splash -
+"SPLASH_SUBTITLE" = "Discover. Watch. Enjoy.";
+
+// MARK: - On Boarding -
+"PAGE1_TITLE" = "Unlimited\nEntertainment";
+"PAGE1_INFO" = "Browse thousands of movies with rich details, ratings, genres, and cast information.";
+"PAGE2_TITLE" = "Weather at a Glance";
+"PAGE2_INFO" = "Stay informed with accurate forecasts and real-time weather updates anytime, anywhere.";
+"PAGE3_TITLE" = "Your Favorites,\nYour Space";
+"PAGE3_INFO" = "Keep your favorite in one place and discover more you'll enjoy.";
+"PAGE4_TITLE" = "Discover Your Next\nFavorite Movie";
+"PAGE4_INFO" = "Explore trending movies, TV Shows, trailers, rating, reviews and where to watch - all in one place.";
+"INFO_ONLY" = "INFORMATION ONLY";
+"PAGE4_MOREINFO" = "This app does not stream or host movies. It helps you discover content, watch trailers, view ratings and find legal streaming platforms.";
+
+// MARK: - Home Screen -
+"WELCOME" = "Welcome to,";
+"SMART_HUB" = "Smart Hub";
+"APP_PERMISSION_NOT_GIV" = "Allow Permission for getting Weather";
+"UNIT_CONVERTER" = "Unit Converter";
+"UNIT_CONVERTER_TAGLINE" = "Convert units instantly";
+"TRANSLATE" = "Translate";
+"TRANSLATE_TAGLINE" = "Instant Translation";
+"WALLPAPERS" = "HD Wallpapers";
+"WALLPAPERS_TAGLINE" = "Browse and download wallpapers";
+"ABOUT_CELEBRITY" = "About the Celebrity";
+"VIEW_ALL" = "View all";
+
+// MARK: - Search Screen -
+"SEARCH_PLACEHOLDER" = "Search Movies & TV Shows";
+"MOVIES" = "Movies";
+"SERIES" = "Series";
+"SEARCH_MEDIA" = "Search Movies or Series";
+"NEWEARCH_PLACEHOLDER" = "Find your favorite movies by searching for a title, actor, or genre.";
+"NO_SEARCH_DATA" = "No data found";
+"NO_SEARCH_DATA_FOUND" = "No data found for";
+
+// MARK: - Weather Screen -
+"WEATHER" = "Weather";
+"MAXIMUM" = "Maximum";
+"HUMIDITY" = "Humidity";
+"WIND" = "Wind";
+"FORECAST" = "7-Day Forecast";
+
+// MARK: - Unit Converter -
+"METERS" = "Meters";
+"KILOMETERS" = "Kilometers";
+"CENTIMETERS" = "Centimeters";
+"MILLIMETERS" = "Millimeters";
+"FEET" = "Feet";
+"INCHES" = "Inches";
+"MILES" = "Miles";
+"YARDS" = "Yards";
+"KILOGRAMS" = "Kilograms";
+"GRAMS" = "Grams";
+"MILIGRAMS" = "Milligrams";
+"POUNDS" = "Pounds";
+"OUNCES" = "Ounces";
+"TONNES" = "Tonnes";
+"STONE" = "Stone";
+"M/S" = "M/s";
+"KM/H" = "Km/h";
+"MPH" = "Mph";
+"KNOTS" = "Knots";
+"FT/S" = "Ft/s";
+"BYTES" = "Bytes";
+"KB" = "KB";
+"MB" = "MB";
+"GB" = "GB";
+"TB" = "TB";
+"PB" = "PB";
+"LENGTH" = "Length";
+"WEIGHT" = "Weight";
+"SPEED" = "Speed";
+"STORAGE" = "Storage";
+
+// MARK: - Translater -
+"SOURCE_TEXT" = "Source Text";
+"SOURCE_PLACEHOLDER" = "Type something to translate…";
+"TRANSLATION_PLACEHOLDER" = "Your translation will appear here…";
+
+// MARK: - Discovery -
+"DISCOVERY" = "Discover";
+"NEW_RELEASE" = "New Releases";
+"TOP_RATED" = "Top Rated";
+"MOST_POPULAR" = "Most Popular";
+"ARRIVING_TODAY" = "Airing Today";
+
+// MARK: - Like -
+"FAVORITE" = "Favorite";
+"NO_FAVORITE" = "Nothing Here Yet";
+"NO_MOVIE_TAGLINE" = "Your favorite movies will appear here.";
+"NO_SERIES_TAGLINE" = "Your favorite TV shows will appear here.";
+
+// MARK: - Movie Details -
+"OVERVIEW" = "Overview";
+"SHOW_LESS" = "Show less...";
+"SHOW_MORE" = "Show More...";
+"MORE_INFO" = "Movie info";
+"TOP_CAST" = "Top Cast";
+"CORE_CREW" = "Core Crew";
+"STATUS" = "Status";
+"LANGUAGE" = "Language";
+"RUNTIME" = "Runtime";
+"REVENUE" = "Revenue";
+"SEASON" = "Season";
+"NO_CAST" = "No Cast Found";
+"NO_CREW" = "No Crew Found";
+"POSTER" = "Poster";
+"VIDEOS" = "Videos";
+"NO_PHOTOS" = "No Photos Found";
+"NO_VIDEO" = "No Video Found";
+"SHARE_TEXT1" = "Hey! Check out";
+"SHARE_TEXT2" = "thought you'd like this one 🎬";
+
+// MARK: - Celebrity Detail -
+"BIOGRAPHY" = "Biography";
+"PERSONAL_INFO" = "Personal info";
+"NO_MEDIA" = "No Media Found";
+"BIRTHDAY" = "Birthday";
+"AGE" = "Age";
+"BIRTHPLACE" = "Birthplace";
+"DEPARTMENT" = "Department";
+
+// MARK: - Puzzle -
+"PUZZLE" = "Puzzle";
+"COMPLETED" = "Complete";
+"PIECES" = "Pieces";
+"ORIGINAL_POSTER" = "Original Poster";
+"ORIGINAL_IMAGE_TAGLINE" = "Tap to reveal the complete image";
+"PUZZLE_NOTES" = "Every piece brings you closer to the complete movie poster. Keep solving to reveal the final image.";
+"CONGRATULATION" = "Congratulations";
+"OK" = "OK";
+"PUZZLE_INSTRACTION" = "Puzzle Instructions";
+"PUZZLE_NOTE1" = "Long press a piece to select it";
+"PUZZLE_NOTE2" = "Drag & drop it in the correct place";
+"PUZZLE_NOTE3" = "Repeat until the poster is complete";
+
+// MARK: - Setting -
+"SETTING" = "Setting";
+"PREFERENCES" = "Preferences";
+"SUPPORT_INFO" = "Support & Information";
+"SHARE_APP" = "Share App";
+"RATE_US" = "Rate Us";
+"PRIVECY_POLICY" = "Privacy Policy";
+"TEMS_USE" = "Terms of Use";
+
+// MARK: - Wallpaper Export -
+"EXPORT" = "Export";
+"DOWNLOADING" = "Exporting...";
+"DOWNLOAD_SUCCESS" = "Export Successfully!";
+"CHECK_PHOTO_APP" = "Photo is save to photos app successfully!";
+"PERMISSION_ACCESS" = "Permission Access";
+"CANCEL" = "Cancel";
+"OPEN_SETTING" = "Open Settings";
+"ALLOW_PHOTO_DOWNLOAD" = "Please allow photo library access in Settings to export photos.";
+
+// MARK: - Language Change -
+"CHUSE_LANGUAGE" = "Choose Your\nPreferred Language";
+"DONE" = "Done";
+
+
+// MARK: - IPAD -
+"CHUSE_LANGUAGE_IPAD" = "Choose Your Preferred Language";
